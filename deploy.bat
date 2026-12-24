@@ -58,7 +58,7 @@ echo.
 echo  ============================================
 echo   [成功] 部署完成！
 echo.
-echo   網址：https://claudiamomi.github.io/peak-plan-2026/
+echo   網址：https://claudiamomi.github.io/peak-plan-2027/
 echo   約 1-2 分鐘後網頁會顯示最新版
 echo  ============================================
 echo.
